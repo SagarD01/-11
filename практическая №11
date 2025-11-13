@@ -1,0 +1,68 @@
+# include <iostream>
+using namespace std;
+
+int main() {
+	setlocale(0, "");
+
+	int fig;
+	int act;
+	int tipy;
+	char tekstur;
+	int lon;
+	int a = 0;  //const
+
+	cout << "Геометрические фигуры"<<endl;
+	cout << "Выберите действие [1]Запустить программу ,[0] Выйти"<<endl;
+	cin >> act;
+
+	if (act == 1) {
+
+
+		cout << "[1] Линия" << endl;
+		cout << "Выберите фигуру: ";
+		cin >> fig;
+
+		system("cls");
+
+		while (fig==1) {
+
+			cout << "Фигура: Линия"<<endl;
+			cout << "Выберите тип фигуры: [1]Горизонтальная, [2]Вертикальная: ";
+			cin >> tipy;
+
+			if (tipy==1) {
+
+				cout << "Выберите текстуру линии: ";
+				cin >> tekstur;
+				cout << "Выберите длину линии: ";
+				cin >> lon;
+
+				while (a<lon) {
+
+					cout << tekstur;
+					a++;
+				}
+				return 0;
+
+			}
+			else {
+
+				cout << "Выберите текстуру линии: ";
+				cin >> tekstur;
+				cout << "Выберите длину линии: ";
+				cin >> lon;
+
+				while (a<lon) {
+
+					cout << tekstur << endl;
+					a++;
+				}
+				return 0;
+			}
+		}
+	}
+	else {
+		cout << "Вы вышли";
+	}
+
+}
